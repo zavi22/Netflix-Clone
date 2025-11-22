@@ -1,3 +1,11 @@
+# Node modules
+node_modules/
+
+# Environment variables (passwords, API keys)
+.env
+.env.local
+.env.*.local
+
 # Logs
 logs
 *.log
